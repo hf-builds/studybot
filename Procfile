@@ -1,1 +1,1 @@
-web: python hairbot.py
+web: python studybot.py
